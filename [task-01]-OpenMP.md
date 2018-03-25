@@ -7,7 +7,7 @@
 
 Working in a box [0,0] [1,1]. We divide it into "ticks" [10, 25, 100, 250, 500, 1000]. The number of points is equal to the square of "ticks". We use the dynamic distribution of points between CPU core. [Commit](https://github.com/sergii-mamedov/st-tasks/commit/e58a2d7fddd5f75da3fb08c06c5167cc5ebda5c1).
 
-CPU util - average use of core in CPU.
+CPU util - average use of core in CPU.  
 Cycle - how exactly CPU cycle used our application.
 
 | Ticks | Threads | CPU util | Time, ms | Cycle, 10^9|
